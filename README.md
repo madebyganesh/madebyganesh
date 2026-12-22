@@ -53,3 +53,10 @@ Open to collaboration, new ideas, and exciting projects!
 ## 🐍 Contribution Snake
 
 ![Snake animation](https://raw.githubusercontent.com/madebyganesh/madebyganesh/output/github-snake.svg)
+
+
+
+## 🐍 My Contribution Graph
+
+![Snake animation](https://raw.githubusercontent.com/madebyganesh/madebyganesh/output/github-snake.svg)
+
