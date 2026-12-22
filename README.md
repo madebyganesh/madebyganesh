@@ -43,3 +43,9 @@ Open to collaboration, new ideas, and exciting projects!
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=madebyganesh&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=madebyganesh&layout=compact&theme=tokyonight)
+
+## 💻 Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,react,nodejs,html,css,mysql,java,git,github,vscode" />
+</p>
