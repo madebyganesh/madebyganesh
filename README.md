@@ -37,3 +37,9 @@ Learning, building, experimenting, and becoming a better developer every day.
 Open to collaboration, new ideas, and exciting projects!
 
 **Thanks for visiting my profile! ⭐**
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=madebyganesh&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=madebyganesh&layout=compact&theme=tokyonight)
