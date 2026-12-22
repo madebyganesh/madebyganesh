@@ -49,3 +49,7 @@ Open to collaboration, new ideas, and exciting projects!
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,react,nodejs,html,css,mysql,java,git,github,vscode" />
 </p>
+
+## 🐍 Contribution Snake
+
+![Snake animation](https://raw.githubusercontent.com/madebyganesh/madebyganesh/output/github-snake.svg)
